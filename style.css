@@ -1,0 +1,721 @@
+.frame {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100px;
+    z-index: 10;
+    background-color: rgba(79, 74, 71, 0.6);
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+/* LOGO */
+.anh {
+    width: 150px;
+    margin-left: 30px;
+    height: auto;
+    margin-right: 10px;
+}
+
+/* PHẦN MENU */
+.menu {
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.menu li {
+    margin-left: 50px;
+    list-style: none;
+    display: inline-block;
+}
+
+.menu li a {
+    position: relative;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.2s ease;
+    padding-bottom: 5px;
+}
+
+.search {
+    margin-left: 50px;
+    padding: 8px 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    border-radius: 50px;
+}
+
+.tim-kiem {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 200px;
+}
+
+.tim-kiem i {
+    position: absolute;
+    left: 220px;
+}
+
+.frame:hover {
+    background-color: #fff;
+}
+
+.frame:hover .menu li a {
+    color: #000;
+}
+
+.frame:hover .search {
+    border: 1px solid red;
+}
+
+.menu li a::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -36px;
+    width: 0;
+    height: 3px;
+    background-color: rgb(60, 49, 186);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.menu li a:hover::after {
+    width: 100%;
+}
+
+/* PHẦN ẢNH ĐỘNG */
+.slider {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+    position: relative;
+}
+
+.slides {
+    display: flex;
+    width: 100%;
+    height: auto;
+    animation: slide 15s infinite;
+    transition: transform 1.5s ease-in-out;
+
+}
+
+.slides img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+@keyframes slide {
+    0% {
+        transform: translateX(0);
+    }
+
+    10% {
+        transform: translateX(0);
+    }
+
+    15% {
+        transform: translateX(-100%);
+    }
+
+    25% {
+        transform: translateX(-100%);
+    }
+
+    30% {
+        transform: translateX(-200%);
+    }
+
+    40% {
+        transform: translateX(-200%);
+    }
+
+    45% {
+        transform: translateX(-300%);
+    }
+
+    55% {
+        transform: translateX(-300%);
+    }
+
+    60% {
+        transform: translateX(-400%);
+    }
+
+    70% {
+        transform: translateX(-400%);
+    }
+
+    75% {
+        transform: translateX(-500%);
+    }
+
+    85% {
+        transform: translateX(-500%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+/* PHẦN ĐĂNG NHẬP */
+.dangnhap {
+    margin-left: auto;
+    margin-right: 30px;
+}
+
+.dangnhap ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.dangnhap li {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.dangnhap li i {
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: orange;
+    transition: transform 0.3s, color 0.3s;
+}
+
+.dangnhap li:hover i {
+    transform: scale(1.2);
+    color: red;
+}
+
+.frame:hover .dangnhap li span {
+    color: #000;
+}
+
+/* HỖ TRỢ KHÁCH HÀNG */
+.ho-tro-khach-hang {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: #fff;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+}
+
+.ho-tro {
+    display: flex;
+    align-items: center;
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 20px;
+    flex-basis: 23%;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.ho-tro:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+}
+
+.ho-tro i {
+    font-size: 32px;
+    color: #fd8a28;
+    margin-right: 15px;
+}
+
+.ho-tro .text-content {
+    display: flex;
+    flex-direction: column;
+}
+
+.ho-tro .text-content span {
+    font-size: 14px;
+    font-weight: bold;
+    color: #e55353;
+    text-transform: uppercase;
+}
+
+.ho-tro .text-content p {
+    font-size: 13px;
+    color: #666;
+    margin: 4px 0 0 0;
+}
+
+.tieu-de {
+    font-family: sans-serif;
+    text-align: center;
+    letter-spacing: 1px;
+    font-size: 25px;
+    padding-top: 20px;
+}
+
+.tin-tuc {
+    display: flex;
+}
+
+.banner {
+    padding: 20px 140px;
+}
+
+.banner img {
+    width: 400px;
+    height: auto;
+    object-fit: contain;
+}
+
+.text-tt {
+    margin-left: 300px;
+    margin-right: 250px;
+}
+
+.click {
+    display: inline-block;
+    background-color: black;
+    padding: 10px 20px;
+    border: 2px solid black;
+}
+
+.click a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+.click:hover {
+    background-color: white;
+}
+
+.click:hover a {
+    color: #000;
+}
+
+.cau-long-moi {
+    display: flex;
+}
+
+.text-tt2 {
+    margin-left: 200px;
+    margin-right: 70px;
+    padding-top: 150px;
+}
+
+.banner2 {
+    padding: 20px 0;
+}
+
+.banner2 img {
+    width: 1000px;
+    height: auto;
+    object-fit: contain;
+}
+
+.clm {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: violet;
+    margin-bottom: 10px;
+}
+
+.text-1 {
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.text-2 {
+    margin-bottom: 30px;
+}
+
+.hang-moi-ve {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px;
+    background-color: #fff;
+}
+
+.san-pham {
+    position: relative;
+    width: 220px;
+    text-align: center;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.san-pham:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.san-pham img {
+    width: 180px;
+    height: 230px;
+    object-fit: contain;
+}
+
+.giam-gia {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: #2196f3;
+    color: #fff;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-size: 14px;
+}
+
+.ten {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 10px 0 5px 0;
+}
+
+.gia-cu {
+    text-decoration: line-through;
+    color: #777;
+    font-size: 13px;
+    margin: 0;
+}
+
+.gia-moi {
+    color: red;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 5px;
+}
+
+
+
+/* ======================================= */
+/* PHẦN ĐÁP ỨNG (RESPONSIVE) */
+/* ======================================= */
+
+/* Cho máy tính bảng (ví dụ: <= 1024px) */
+@media (max-width: 1024px) {
+
+    /* Header */
+    .frame {
+        padding: 0 15px;
+        /* Giảm padding */
+        flex-wrap: wrap;
+        /* Cho phép rớt dòng nếu cần */
+        justify-content: space-between;
+        /* Đẩy các mục ra xa */
+        height: auto;
+        /* Chiều cao tự động */
+        padding: 10px 15px;
+    }
+
+    .anh {
+        width: 130px;
+        /* Giảm logo */
+        margin-left: 0;
+    }
+
+    .menu {
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu li {
+        margin-left: 20px;
+        /* Giảm khoảng cách menu */
+    }
+
+    .menu li a {
+        font-size: 14px;
+    }
+
+    .search {
+        margin-left: 20px;
+        width: 150px;
+        /* Giảm ô tìm kiếm */
+    }
+
+    .tim-kiem i {
+        left: 170px;
+        /* Điều chỉnh icon search */
+    }
+
+    .dangnhap {
+        margin-left: 10px;
+        /* Giảm margin trái (auto) */
+        margin-right: 0;
+    }
+
+    .dangnhap ul {
+        gap: 15px;
+        /* Giảm khoảng cách icon */
+        padding: 0;
+    }
+
+    .dangnhap li i {
+        font-size: 20px;
+    }
+
+    .dangnhap li span {
+        font-size: 12px;
+    }
+
+    /* Hỗ trợ khách hàng */
+    .ho-tro-khach-hang {
+        flex-wrap: wrap;
+        /* Cho phép các mục xuống dòng */
+        padding: 20px;
+        gap: 15px;
+    }
+
+    .ho-tro {
+        flex-basis: 48%;
+        /* 2 mục mỗi hàng */
+        margin: 0;
+        /* Bỏ margin nếu đã dùng gap */
+        padding: 15px;
+    }
+
+    .ho-tro i {
+        font-size: 28px;
+    }
+
+    /* Tin tức */
+    .tin-tuc {
+        flex-direction: column;
+        /* Xếp chồng lên nhau */
+        align-items: center;
+    }
+
+    .banner {
+        padding: 20px;
+        box-sizing: border-box;
+        /* Thêm để padding không làm vỡ layout */
+    }
+
+    .banner img {
+        width: 100%;
+        /* Ảnh rộng tối đa */
+        max-width: 400px;
+    }
+
+    .text-tt {
+        margin: 0;
+        padding: 20px;
+        text-align: left;
+        /* Giữ căn trái cho dễ đọc */
+        box-sizing: border-box;
+    }
+
+    /* Cầu lông mới */
+    .cau-long-moi {
+        flex-direction: column-reverse;
+        /* Đảo ngược, cho ảnh lên trước */
+        align-items: center;
+    }
+
+    .banner2 {
+        padding: 20px 0;
+        width: 100%;
+        /* Đảm bảo banner2 chiếm đủ rộng */
+        box-sizing: border-box;
+    }
+
+    .banner2 img {
+        width: 100%;
+        /* Ảnh rộng 100% */
+        height: auto;
+    }
+
+    .text-tt2 {
+        margin: 0;
+        padding: 20px;
+        padding-top: 20px;
+        /* Reset padding top */
+        text-align: left;
+        /* Giữ căn trái */
+        box-sizing: border-box;
+    }
+}
+
+
+/* Cho điện thoại di động (ví dụ: <= 768px) */
+@media (max-width: 768px) {
+
+    /* Header */
+    .frame {
+        flex-direction: column;
+        /* Xếp chồng header */
+        align-items: center;
+        /* Căn giữa các mục */
+        height: auto;
+        /* Chiều cao tự động */
+        padding: 10px;
+        position: relative;
+        /* Đổi thành relative để không đè lên nội dung */
+    }
+
+    .logo {
+        margin-bottom: 10px;
+    }
+
+    .anh {
+        margin: 0;
+    }
+
+    .menu {
+        width: 100%;
+        justify-content: center;
+        margin-bottom: 10px;
+        overflow-x: auto;
+        /* Cho phép cuộn ngang menu nếu không đủ chỗ */
+    }
+
+    .menu ul {
+        flex-wrap: nowrap;
+        /* Không cho rớt dòng, để cuộn */
+        justify-content: flex-start;
+        /* Bắt đầu từ bên trái */
+        padding: 0;
+        margin: 0;
+    }
+
+    .menu li {
+        margin: 5px 10px;
+        flex-shrink: 0;
+        /* Ngăn các mục menu bị co lại */
+    }
+
+    .tim-kiem {
+        width: 90%;
+        margin: 0 0 10px 0;
+        /* Bỏ margin trái */
+    }
+
+    .search {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .tim-kiem i {
+        position: absolute;
+        left: auto;
+        right: 15px;
+        /* Đặt icon vào trong ô */
+        color: #333;
+    }
+
+    .dangnhap {
+        margin: 0;
+        width: 90%;
+    }
+
+    .dangnhap ul {
+        justify-content: space-around;
+        /* Dàn đều */
+    }
+
+    .dangnhap li span {
+        display: none;
+        /* Ẩn chữ, chỉ để icon */
+    }
+
+    .dangnhap li i {
+        margin-bottom: 0;
+    }
+
+    .frame:hover .dangnhap li span {
+        display: none;
+        /* Vẫn ẩn khi hover */
+    }
+
+    /* Gạch chân hover của menu */
+    .menu li a::after {
+        bottom: -5px;
+    }
+
+    /* Hỗ trợ khách hàng */
+    .ho-tro {
+        flex-basis: 100%;
+        /* 1 mục mỗi hàng */
+    }
+
+    /* Tin tức */
+    .tieu-de {
+        font-size: 20px;
+    }
+
+    .text-tt {
+        padding: 15px;
+    }
+
+    .text-tt h2,
+    .text-tt2 h2 {
+        font-size: 1.1rem;
+        /* 18px */
+        line-height: 1.4;
+    }
+
+    .text-tt p,
+    .text-tt2 p {
+        font-size: 0.9rem;
+        /* 14px */
+    }
+
+    /* Cầu lông mới */
+    .text-tt2 {
+        padding: 15px;
+    }
+
+    /* Hàng mới về */
+    .hang-moi-ve {
+        padding: 20px 10px;
+        gap: 15px;
+    }
+
+    .san-pham {
+        width: 45%;
+        /* 2 sản phẩm 1 hàng */
+        flex-grow: 1;
+        /* Cho phép co giãn */
+        padding: 10px;
+    }
+
+    .san-pham img {
+        width: 100%;
+        /* Ảnh sản phẩm linh hoạt */
+        height: auto;
+    }
+}
+
+
+/* Cho màn hình rất nhỏ (ví dụ: <= 480px) */
+@media (max-width: 480px) {
+
+    /* Sản phẩm */
+    .san-pham {
+        width: 100%;
+        /* 1 sản phẩm 1 hàng */
+    }
+}
